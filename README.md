@@ -68,6 +68,8 @@ Products behind a certificate of your own CA need it trusted: mount it and set `
 | `PORT` | `8080` | HTTP port |
 | `COMPLIANCE_PUBLIC_URL` | `http://localhost:8080` | The address people open, with `https://` behind your TLS proxy |
 | `OPENASY_PRODUCTS` | | The install's products: the product switcher, and where compliance reads them |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `COMPLIANCE_SOURCES` | | `product=address` of a product's `/metrics` where it is not under its address |
 | `COMPLIANCE_COLLECT_MINUTES` | `15` | How often the products are read |
 | `COMPLIANCE_SECRETS_KEY_FILE` | `/run/secrets/openasy-kek` | 32-byte key-encryption key |
